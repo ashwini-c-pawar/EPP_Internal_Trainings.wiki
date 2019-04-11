@@ -1,1 +1,1 @@
-[/Assignments - Shortcut| Assignment]
+[[/Assignments - Shortcut| Assignment]]
